@@ -1,0 +1,23 @@
+body {
+  background-color: #88c9bf;
+  color: #212529;
+  font-family: 'Arial', sans-serif;
+}
+
+h1, h2 {
+  color: #2a5177; 
+}
+
+
+.card {
+  border: none;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+footer {
+  background-color: #343a40;
+  color: #ffffff;
+  padding: 1rem;
+  text-align: center;
+}

@@ -1,0 +1,64 @@
+body {
+    background-image: url('https://raw.githubusercontent.com/orelativity/orelativity-images-for-ca2/refs/heads/main/beautiful-office.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 100vh;
+    margin: 0;
+    position: relative;
+  }
+
+
+  
+main {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 100px;
+  text-align: center;
+}
+
+.content {
+  background: rgba(214, 176, 176, 0.7); /* Semi-transparent background for text readability */
+  padding: 2rem;
+  border-radius: 10px;
+  max-width: 800px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+}
+
+h1 {
+  font-size: 3rem;
+  text-shadow: 0 4px 6px rgba(0, 0, 0, 0.8); /* Text shadow for better visibility */
+  margin-bottom: 1rem;
+}
+
+p {
+  font-size: 1.25rem;
+  line-height: 1.5;
+}
+
+main .btn {
+  margin-top: 2rem;
+  margin-right: 20px;
+  margin-left: 20px;
+  font-size: 1.25rem;
+  padding: 0.8rem 2rem;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+}
+
+.btn:hover {
+  background-color: #0056b3;
+}
+
+#playerCount {
+  font-size: 4rem;
+  font-weight: bold;
+  color: #fff;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.8); /* Add text shadow for better visibility */
+}

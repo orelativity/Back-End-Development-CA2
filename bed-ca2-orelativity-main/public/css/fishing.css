@@ -1,0 +1,54 @@
+/* General Styling */
+body {
+  background-color: #88c9bf;
+  color: #212529;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Headings */
+h1, h2 {
+  color: #ffffff;
+  text-align: center;
+  font-weight: bold;
+  text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2);
+  margin-bottom: 20px;
+}
+
+/* Cards Layout */
+.row {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.card {
+  background: #ffffff;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.2);
+  transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+  width: 100%;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 5px 5px 20px rgba(0, 0, 0, 0.3);
+}
+
+.card img {
+  width: 100%;
+  height: auto;
+  border-bottom: 3px solid #bed0e2;
+}
+
+.card-body {
+  padding: 20px;
+  text-align: center;
+}
+
+@media (min-width: 768px) {
+  .col-md-4 {
+      flex: 0 0 calc(33.333% - 15px);
+      max-width: calc(33.333% - 15px);
+  }
+}

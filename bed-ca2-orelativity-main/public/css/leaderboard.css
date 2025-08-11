@@ -1,0 +1,43 @@
+body {
+    background-color: #88c9bf;
+}
+
+.game-title {
+    font-size: 2.5rem;
+    text-shadow: 2px 2px 5px rgba(255, 255, 255, 0.3);
+    margin-bottom: 20px;
+}
+
+.rarity-select {
+    font-size: 1.2rem;
+    width: 250px;
+    padding: 10px;
+    background-color: #FFD700;
+    color: black;
+    font-weight: bold;
+    border: 2px solid white;
+    box-shadow: 3px 3px 10px rgba(255, 255, 255, 0.5);
+}
+
+.table-container {
+    background: rgba(0, 0, 0, 0.8);
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 5px 5px 20px rgba(0, 0, 0, 0.5);
+}
+
+.leaderboard-table {
+    color: white;
+    border-collapse: collapse;
+    width: 100%;
+}
+
+.leaderboard-table th {
+    font-size: 1.2rem;
+    background-color: #FFD700;
+    color: black;
+}
+
+.leaderboard-table tbody tr:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+}

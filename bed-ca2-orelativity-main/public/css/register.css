@@ -1,0 +1,17 @@
+body {
+    background-image: url('https://raw.githubusercontent.com/orelativity/orelativity-images-for-ca2/refs/heads/main/beautiful-office.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 100vh;
+    position: relative;
+  }
+
+
+.custom-bg {
+    background: rgba(202, 161, 161, 0.7); /* Semi-transparent background for text readability */
+    padding: 2rem;
+    border-radius: 10px;
+    max-width: 70%;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+}
